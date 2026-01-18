@@ -1,0 +1,78 @@
+<form method="POST" class="custom-form">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit" class="btn save-btn">Save</button>
+</form>
+
+<style>
+/* Body font va background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 20px;
+}
+
+/* Form container */
+.custom-form {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Input va textarea */
+.custom-form input,
+.custom-form textarea,
+.custom-form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+/* Fokus effekti input va textarea */
+.custom-form input:focus,
+.custom-form textarea:focus,
+.custom-form select:focus {
+    border-color: #4CAF50;
+    outline: none;
+    box-shadow: 0 0 5px rgba(76,175,80,0.4);
+}
+
+/* Button */
+.custom-form .btn {
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+/* Save button style */
+.custom-form .save-btn {
+    background-color: #4CAF50;
+    color: white;
+    width: 100%;
+    font-size: 16px;
+}
+
+.custom-form .save-btn:hover {
+    background-color: #45a049;
+}
+
+/* Label style (agar ishlatilsa) */
+.custom-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+</style>

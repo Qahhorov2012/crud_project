@@ -1,0 +1,73 @@
+<h2>All Items</h2>
+
+<div class="items-list">
+    {% for d in dataset %}
+        <a href="/{{ d.id }}/" class="item-link">{{ d.title }}</a><br>
+    {% endfor %}
+</div>
+
+<a href="/create/" class="create-btn">➕ Create New</a>
+
+<style>
+/* Body fon va font */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 20px;
+}
+
+/* Sarlavha */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* List container */
+.items-list {
+    max-width: 500px;
+    margin: 0 auto 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Har bir link */
+.item-link {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover effekti */
+.item-link:hover {
+    background-color: #e8f5e9;
+    color: #388E3C;
+}
+
+/* Create button */
+.create-btn {
+    display: block;
+    max-width: 200px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 12px 20px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover Create button */
+.create-btn:hover {
+    background-color: #45a049;
+}
+</style>

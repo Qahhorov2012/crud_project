@@ -1,0 +1,72 @@
+<form method="POST" class="delete-form">
+    {% csrf_token %}
+    <p>Are you sure?</p>
+
+    <button type="submit" class="btn yes-btn">Yes</button>
+    <a href="/" class="btn cancel-btn">Cancel</a>
+</form>
+
+<style>
+/* Body font va background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 20px;
+}
+
+/* Form container */
+.delete-form {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Message */
+.delete-form p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Buttons common style */
+.delete-form .btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+    margin: 0 10px;
+    display: inline-block;
+    cursor: pointer;
+    border: none;
+}
+
+/* Yes button - red */
+.delete-form .yes-btn {
+    background-color: #f44336;
+}
+
+.delete-form .yes-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Cancel button - grey */
+.delete-form .cancel-btn {
+    background-color: #607d8b;
+}
+
+.delete-form .cancel-btn:hover {
+    background-color: #455a64;
+}
+
+/* Button spacing */
+.delete-form .btn + .btn {
+    margin-left: 15px;
+}
+</style>
